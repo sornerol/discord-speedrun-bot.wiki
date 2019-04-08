@@ -4,5 +4,5 @@ This wiki serves as documentation for Discord Speedrun Bot. Use the following li
 
 * Join the Discord Server (Open access coming soon)
 * Quick Start Guide
-* Commands Reference
-* Issues/Feature Requests 
+* [Commands Reference](https://github.com/sornerol/discord-speedrun-bot/wiki/Commands-Reference)
+* [Issues/Feature Requests](https://github.com/sornerol/discord-speedrun-bot/issues) 
