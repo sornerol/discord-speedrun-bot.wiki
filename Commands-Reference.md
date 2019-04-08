@@ -1,4 +1,4 @@
-# `#racebot` channel commands
+# #racebot channel commands
 ## .startrace [description]
 Creates a new race channel. RaceBot will create a new text channel and voice channel for the race, as well as a race role that will be assigned to racers. `[description]` is displayed to other members to explain what the race is for (e.g. *Super Mario Bros. - Any%*). Limit of 50 characters.
 
@@ -11,11 +11,13 @@ Changes your status to "Ready." Once all racers are ready, the countdown will be
 Changes your status to "Not Ready."
 ## .done
 When you have completed the race goal, use `.done` to let RaceBot know you've finished. RaceBot will respond with your place and finish time.
-## .notdone **Not implemented yet**
+## .notdone
+**Not implemented yet**  
 Used if you mistakenly type `.done.` RaceBot will set your status back to "Ready" and will clear out your finish time and place. If the race status is "Recently completed," RaceBot will change the race status back to "In Progress."
 ## .quit
 Remove yourself from a race. If the race status is "Entry Open," RaceBot will simply delete your entry information, and you will be free to rejoin if you change your mind. If the race status is "In Progress," RaceBot will record your result as a forfeit, and you will not be able to rejoin the race. This command will not work if the race has any other status.
-## .comment **Not implemented yet**
+## .comment
+**Not implemented yet**  
 Record a comment for the race.
 ## .cancel
 Cancels an open race. This command can only be used by the race creator or a moderator, and can only be used for races that are not completed.
