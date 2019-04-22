@@ -23,6 +23,8 @@ Record a comment for the race.
 Cancels an open race. This command can only be used by the race creator or a moderator, and can only be used for races that are not completed.
 ## .setdescription [description]
 Changes the description of an existing race. The race creator can use this command as long as the race status is "Entry Open." Moderators can use this command at any time.
+## .time
+Returns the amount of time that's elapsed since the race began.
 
 # Moderator-only commands
 ## .purge
