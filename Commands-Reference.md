@@ -12,7 +12,7 @@ Changes your status to "Not Ready."
 ## .done
 When you have completed the race goal, use `.done` to let RaceBot know you've finished. RaceBot will respond with your place and finish time.
 ## .notdone
-Used if you mistakenly type `.done.` RaceBot will set your status back to "Ready" and will clear out your finish time and place. If the race status is "Recently Completed," RaceBot will change the race status back to "In Progress."
+Used if you mistakenly type `.done`. RaceBot will set your status back to "Ready" and will clear out your finish time and place. If the race status is "Recently Completed," RaceBot will change the race status back to "In Progress."
 ## .quit
 Remove yourself from a race. If the race status is "Entry Open," RaceBot will simply delete your entry information, and you will be free to rejoin if you change your mind. If the race status is "In Progress," RaceBot will record your result as a forfeit, and you will not be able to rejoin the race. This command will not work if the race has any other status.
 ## .comment
