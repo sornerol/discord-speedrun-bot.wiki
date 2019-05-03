@@ -27,9 +27,9 @@ Returns the amount of time that's elapsed since the race began.
 
 # Moderator-only commands
 ## .purge
-Deletes all messages from a channel. Works in any channel that a moderator can send messages to.
+Bulk deletes messages from a channel. This command deletes ALL messages in a channel that are newer than two weeks. This command works in any channel that a moderator can send messages to.
 ## .refresh
-Forces RaceBot to update the race channel topic. If the race hasn't started yet, this command also makes RaceBot check whether the race can start. If the race is in progress, this command makes RaceBot check whether the race is completed.
+Forces RaceBot to update the race channel topic and do checks for starting or completing the race.
 ## .forcestart
 Attempts to force a race to start. A 30-second warning will be given to everyone. During this time, no new racers can join. At the end of 30 seconds, anyone who is not ready will be kicked from the race. If everyone readies up before the 30 second timer, the race will start normally. If `.forcestart` causes fewer that two racers to remain, the race will not start, and the race status will be returned back to "Entry Open."
 
