@@ -1,5 +1,7 @@
 This quick start guide will help you get started using RaceBot. This page is meant to be a quick overview of how RaceBot works. For more detailed information, check out the [RaceBot commands reference page](https://github.com/sornerol/discord-speedrun-bot/wiki/Commands-Reference).
 
+*This guide assumes you are already familiar with Discord. If you've never used Discord before, sign up for a free account at [discordapp.com](https://discordapp.com/)*
+
 # For SRL Users
 If you've used SpeedRunsLive's IRC racebot, you should have no problem adapting to Discord RaceBot. However, there are a few subtle differences you should know about:
 * **Starting Races:** Unlike SRL, RaceBot does not care about what game or category you are racing. To start a race, type `.startrace [description]` in the `#racebot` channel, where description is a meaningful description of the race (such as "Super Mario Bros. - Any%."
